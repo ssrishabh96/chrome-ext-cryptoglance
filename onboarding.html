@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to CryptoGlance</title>
+  <link rel="stylesheet" href="onboarding.css">
+</head>
+<body>
+  <div class="onboarding-container">
+    <!-- Step 1: Welcome -->
+    <div class="onboarding-step active" data-step="1">
+      <div class="step-icon">₿</div>
+      <h1>Welcome to CryptoGlance</h1>
+      <p class="step-subtitle">Your private cryptocurrency dashboard, always one click away.</p>
+      
+      <div class="feature-grid">
+        <div class="feature-card">
+          <span class="feature-emoji">📊</span>
+          <h3>Real-Time Prices</h3>
+          <p>Live prices from CoinGecko, auto-refreshing every 2 minutes. No API key needed.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-emoji">💼</span>
+          <h3>Portfolio Tracker</h3>
+          <p>Track your crypto holdings, see total value, and monitor profit/loss in real time.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-emoji">🔔</span>
+          <h3>Price Alerts</h3>
+          <p>Set alerts for price targets or percentage changes. Get notified instantly.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-emoji">🔒</span>
+          <h3>100% Private</h3>
+          <p>All data stored locally on your device. Nothing is ever sent to our servers.</p>
+        </div>
+      </div>
+
+      <button class="btn-next" data-next="2">Get Started →</button>
+    </div>
+
+    <!-- Step 2: Permissions -->
+    <div class="onboarding-step" data-step="2">
+      <div class="step-icon">🛡️</div>
+      <h1>How It Works</h1>
+      <p class="step-subtitle">CryptoGlance uses minimal permissions to keep you informed.</p>
+
+      <div class="permission-list">
+        <div class="permission-item">
+          <span class="perm-icon">💾</span>
+          <div>
+            <strong>Storage</strong>
+            <p>Saves your watchlist, portfolio, and settings locally on your device.</p>
+          </div>
+        </div>
+        <div class="permission-item">
+          <span class="perm-icon">📌</span>
+          <div>
+            <strong>Side Panel</strong>
+            <p>Displays the dashboard in Chrome's side panel for always-visible access.</p>
+          </div>
+        </div>
+        <div class="permission-item">
+          <span class="perm-icon">⏰</span>
+          <div>
+            <strong>Alarms</strong>
+            <p>Refreshes prices periodically and checks your price alerts.</p>
+          </div>
+        </div>
+        <div class="permission-item">
+          <span class="perm-icon">🔔</span>
+          <div>
+            <strong>Notifications</strong>
+            <p>Sends desktop alerts when your price targets are hit.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="privacy-note">
+        <strong>🔒 Privacy First:</strong> CryptoGlance fetches prices from CoinGecko's free API. 
+        No personal data, no tracking, no accounts. Your watchlist and portfolio never leave your device.
+      </div>
+
+      <button class="btn-next" data-next="3">Next →</button>
+    </div>
+
+    <!-- Step 3: Quick Tips -->
+    <div class="onboarding-step" data-step="3">
+      <div class="step-icon">⚡</div>
+      <h1>Quick Tips</h1>
+      <p class="step-subtitle">Get the most out of CryptoGlance in seconds.</p>
+
+      <div class="tips-list">
+        <div class="tip-item">
+          <span class="tip-number">1</span>
+          <div>
+            <strong>Open the Dashboard</strong>
+            <p>Click the CryptoGlance icon in the toolbar, or press <kbd>Ctrl+Shift+K</kbd> (<kbd>⌘+Shift+K</kbd> on Mac).</p>
+          </div>
+        </div>
+        <div class="tip-item">
+          <span class="tip-number">2</span>
+          <div>
+            <strong>Add Coins to Your Watchlist</strong>
+            <p>Use the Search tab to find any coin, then click the star (★) to add it.</p>
+          </div>
+        </div>
+        <div class="tip-item">
+          <span class="tip-number">3</span>
+          <div>
+            <strong>Track Your Portfolio</strong>
+            <p>Go to Portfolio → Add Holding. Enter your coins and amounts to see total value.</p>
+          </div>
+        </div>
+        <div class="tip-item">
+          <span class="tip-number">4</span>
+          <div>
+            <strong>Set Price Alerts</strong>
+            <p>Go to Alerts → New Alert. Choose a coin and target price to get notified.</p>
+          </div>
+        </div>
+        <div class="tip-item">
+          <span class="tip-number">5</span>
+          <div>
+            <strong>Quick Lookup</strong>
+            <p>Right-click any text on a page and select "Look up on CryptoGlance" to search for a coin.</p>
+          </div>
+        </div>
+      </div>
+
+      <button class="btn-next btn-primary-cta" id="btn-finish">Open CryptoGlance 🚀</button>
+    </div>
+
+    <!-- Progress Dots -->
+    <div class="progress-dots">
+      <span class="dot active" data-step="1"></span>
+      <span class="dot" data-step="2"></span>
+      <span class="dot" data-step="3"></span>
+    </div>
+  </div>
+
+  <script src="onboarding.js"></script>
+</body>
+</html>

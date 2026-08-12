@@ -1,0 +1,49 @@
+{
+  "manifest_version": 3,
+  "name": "CryptoGlance: Live Crypto Dashboard & Portfolio",
+  "version": "1.0.0",
+  "description": "Real-time cryptocurrency prices, portfolio tracking, price alerts, and market data in a sleek side panel. Free CoinGecko API, 100% private.",
+  "permissions": [
+    "storage",
+    "sidePanel",
+    "alarms",
+    "notifications",
+    "contextMenus"
+  ],
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "Open CryptoGlance"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "open-cryptoglance": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+K",
+        "mac": "Command+Shift+K"
+      },
+      "description": "Open CryptoGlance side panel"
+    },
+    "refresh-prices": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+R",
+        "mac": "Command+Shift+R"
+      },
+      "description": "Refresh cryptocurrency prices"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "homepage_url": "https://ssrishabh96.github.io/chrome-extensions/privacy/cryptoglance.html"
+}
